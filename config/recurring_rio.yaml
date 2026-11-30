@@ -268,3 +268,205 @@ events:
     notes: >-
       Weekly choro roda; guest musicians sit in (canjas), all ages. Confirmed on their Instagram,
       Oct 2026 ("todas as terças a partir das 20h"). Price not stated.
+
+  # Grupo Especial rehearsals, Carnaval 2027 season, from the @fala.paulinhaa guide (2026-11-29).
+  # Times are when people gather; the bateria gets going later. Heavy rain cancels street rehearsals.
+  # Desfiles Feb 7-9; técnicos at the Sapucaí Jan 23-31, so these stop at the end of January.
+  - name: "Ensaio de rua: Paraíso do Tuiuti"
+    venue: "Campo de São Cristóvão 33"
+    neighborhood: São Cristóvão
+    weekday: monday
+    time: "19:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Unidos de Vila Isabel"
+    venue: "Boulevard 28 de Setembro, em frente à Basílica N. Sra. de Lourdes"
+    neighborhood: Vila Isabel
+    weekday: wednesday
+    time: "20:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Unidos da Tijuca"
+    venue: "Rua Geógrafo Milton Santos, Via D1"
+    neighborhood: Santo Cristo
+    weekday: thursday
+    time: "20:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Acadêmicos do Salgueiro"
+    venue: "Rua Maxwell 581"
+    neighborhood: Andaraí
+    weekday: thursday
+    time: "20:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: União de Maricá"
+    venue: "Passarela Adélia Breve, Centro de Maricá"
+    neighborhood: Maricá
+    weekday: friday
+    time: "21:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Mocidade Independente"
+    venue: "Av. Ministro Ary Franco"
+    neighborhood: Bangu
+    weekday: saturday
+    time: "18:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Beija-Flor"
+    venue: "Estrada Mirandela"
+    neighborhood: Nilópolis
+    weekday: saturday
+    time: "20:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Imperatriz Leopoldinense"
+    venue: "Rua Euclides Faria"
+    neighborhood: Ramos
+    weekday: sunday
+    time: "17:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Mangueira"
+    venue: "Rua Visconde de Niterói"
+    neighborhood: Mangueira
+    weekday: sunday
+    time: "17:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Portela"
+    venue: "Estrada do Portela, esq. Rua Clara Nunes"
+    neighborhood: Madureira
+    weekday: sunday
+    time: "18:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Viradouro"
+    venue: "Av. Ernani do Amaral Peixoto, Centro de Niterói"
+    neighborhood: Niterói
+    weekday: sunday
+    time: "18:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de rua: Grande Rio"
+    venue: "Av. Brigadeiro Lima e Silva, Centro de Duque de Caxias"
+    neighborhood: Duque de Caxias
+    weekday: sunday
+    time: "19:00"
+    free: true
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Street rehearsal: the school's community runs through its parade on the avenue near the quadra, bateria and all. Free. Check the school's Instagram that day."
+
+  - name: "Ensaio de quadra: Viradouro"
+    venue: "Quadra da Viradouro, Av. do Contorno 16"
+    neighborhood: Barreto, Niterói
+    weekday: tuesday
+    time: "19:00"
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Weekly quadra night: samba-enredo rehearsal with the bateria, sometimes a show after. Entry price not in the guide."
+
+  - name: "Ensaio de quadra: Portela"
+    venue: "Quadra da Portela, Rua Clara Nunes 81"
+    neighborhood: Madureira
+    weekday: wednesday
+    time: "20:00"
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Weekly quadra night: samba-enredo rehearsal with the bateria, sometimes a show after. Entry price not in the guide."
+
+  - name: "Ensaio de quadra: Mangueira"
+    venue: "Palácio do Samba, Rua Visconde de Niterói 1072"
+    neighborhood: Mangueira
+    weekday: thursday
+    time: "20:00"
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Weekly quadra night: samba-enredo rehearsal with the bateria, sometimes a show after. Entry price not in the guide."
+
+  - name: "Ensaio de quadra: Beija-Flor"
+    venue: "Quadra da Beija-Flor, Pracinha Wallace Paes Leme 1025"
+    neighborhood: Nilópolis
+    weekday: thursday
+    time: "21:00"
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Weekly quadra night: samba-enredo rehearsal with the bateria, sometimes a show after. Entry price not in the guide."
+
+  - name: "Ensaio de quadra: Imperatriz Leopoldinense"
+    venue: "Quadra da Imperatriz, Rua Professor Lacê 235"
+    neighborhood: Ramos
+    weekday: friday
+    time: "20:00"
+    kind: show
+    genre: samba
+    link: https://www.instagram.com/p/DgVR61vINV3/
+    active_until: 2027-01-31
+    notes: "Weekly quadra night: samba-enredo rehearsal with the bateria, sometimes a show after. Entry price not in the guide."
