@@ -442,3 +442,13 @@ gigs:
     kind: show
     notes: "Série UNIRIO Musical lecture-concert: Cristovão Bastos (piano) and singer Ilana Volcov. UNIRIO's arts centre, Av. Pasteur. Price not on the flyer (the series is usually free)."
     heard: 2026-11-20
+  - title: "Chorolê (Israeli choro ensemble)"
+    artists: [Chorolê]
+    date: 2026-12-03
+    time: "19:00"
+    venue: Casa do Pandeiro
+    neighborhood: Centro
+    genre: choro
+    kind: show
+    notes: "Tip: 'Israeli choro group at Casa do Pandeiro' (Travessa do Ouvidor 36). Assumed to be Chorolê (flute/accordion, clarinet, cavaquinho, 7-string, pandeiro), who played Unibes Cultural SP on 29/11 (R$80) mid Brazil tour. Rio date not confirmed online; price unknown."
+    heard: 2026-12-01
