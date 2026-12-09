@@ -452,3 +452,15 @@ gigs:
     kind: show
     notes: "Tip: 'Israeli choro group at Casa do Pandeiro' (Travessa do Ouvidor 36). Assumed to be Chorolê (flute/accordion, clarinet, cavaquinho, 7-string, pandeiro), who played Unibes Cultural SP on 29/11 (R$80) mid Brazil tour. Rio date not confirmed online; price unknown."
     heard: 2026-12-01
+  - title: "Workshop de pandeiro com Sergio Krakowski"
+    artists: [Sergio Krakowski]
+    date: 2026-12-19
+    time: "11:00"
+    end_time: "13:00"
+    venue: Casa do Pandeiro
+    neighborhood: Centro
+    price: 70
+    genre: choro
+    kind: show
+    notes: "Pandeiro workshop (a class, not a show), 11h–13h. R$70 in advance, R$90 at the door. Travessa do Ouvidor 36. From @casadopandeiro's story."
+    heard: 2026-12-09
