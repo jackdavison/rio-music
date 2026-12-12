@@ -464,3 +464,14 @@ gigs:
     kind: show
     notes: "Pandeiro workshop (a class, not a show), 11h–13h. R$70 in advance, R$90 at the door. Travessa do Ouvidor 36. From @casadopandeiro's story."
     heard: 2026-12-09
+  - title: "Orquestra Samba Misturado"
+    artists: [Orquestra Samba Misturado, Flávia Enne, Wal de Oliveira]
+    date: 2026-12-18
+    time: "19:30"
+    venue: Casa do Pandeiro
+    neighborhood: Centro
+    price: 20
+    genre: samba
+    kind: show
+    notes: "Big samba band with horns (sax, trumpet, trombone), guests Flávia Enne and Wal de Oliveira. Couvert R$20. Travessa do Ouvidor 36. From the flyer."
+    heard: 2026-12-12
