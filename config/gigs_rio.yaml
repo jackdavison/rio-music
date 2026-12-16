@@ -475,3 +475,15 @@ gigs:
     kind: show
     notes: "Big samba band with horns (sax, trumpet, trombone), guests Flávia Enne and Wal de Oliveira. Couvert R$20. Travessa do Ouvidor 36. From the flyer."
     heard: 2026-12-12
+  - title: "Paulinho da Viola na Academia Brasileira de Letras"
+    artists: [Paulinho da Viola]
+    date: 2026-12-17
+    time: "18:00"
+    venue: Academia Brasileira de Letras
+    neighborhood: Centro
+    free: true
+    genre: samba
+    kind: show
+    link: https://www.instagram.com/p/Dg-q92YpFnB/
+    notes: "Free; closes ABL's cultural programme for the year. Passes handed out at the door from 16h, first come first served, one per person. Av. Presidente Wilson 203. Via @rioeventos_rio."
+    heard: 2026-12-16
