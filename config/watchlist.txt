@@ -18,3 +18,4 @@ artist: Choro Novo
 artist: Cristovão Bastos
 artist: Chorolê
 artist: Sergio Krakowski
+artist: Naomi Kumamoto

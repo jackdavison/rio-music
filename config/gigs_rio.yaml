@@ -497,3 +497,14 @@ gigs:
     kind: roda
     notes: "Sarau (violão and pandeiro on the flyer). R. Cardoso Júnior 312. Price not on the flyer."
     heard: 2026-12-16
+  - title: "Roda de choro: Naomi Kumamoto & convidados (saideira de 2026)"
+    artists: [Naomi Kumamoto, Celsinho Silva, Léo Pereira, Paulo Aragão, Pedro Aragão]
+    date: 2026-12-20
+    time: "11:00"
+    end_time: "14:00"
+    venue: Bar do Serginho
+    neighborhood: Santa Teresa
+    genre: choro
+    kind: roda
+    notes: "Naomi Kumamoto (flute)'s last roda of the year, with Celsinho Silva, Léo Pereira, Paulo Aragão and Pedro Aragão. Rua Dias de Barros 2a. Price not on the flyer."
+    heard: 2026-12-18

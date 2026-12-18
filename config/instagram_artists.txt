@@ -43,3 +43,4 @@ sergio.alvares.br br            # Sergio Alvares
 rafael_barata_drummer br        # Rafael Barata
 luisamitrepiano bh              # Luísa Mitre
 natmitre bh                     # Natalia Mitre
+naomikumamoto rio             # Naomi Kumamoto, choro flute (rodas at Bar do Serginho)
