@@ -124,8 +124,32 @@ def posts_for(accounts: list[str], per_account: int, since_days: int) -> list[di
             # credit the account we asked for: collab posts carry the partner as ownerUsername
             _fetched.setdefault(_source_account(p), []).append(p)
             if p.get("id") or p.get("shortCode"):
-                db.cache_put("instagram_post", _post_id(p), p)
+                db.cache_put("instagram_post", _post_id(p), slim(p))
+        prune_posts()
     return [p for a in accounts for p in _fetched.get(a.lower(), [])]
+
+
+POST_KEYS = ("id", "shortCode", "url", "type", "caption", "timestamp", "ownerUsername", "ownerFullName",
+             "inputUrl", "displayUrl", "images", "locationName")
+POST_KEEP_DAYS = 60
+
+
+def slim(p: dict) -> dict:
+    """The fields extract() and compare-models read. Apify's full post (comments, tagged users,
+    carousel metadata) is ~20 KB and pushed events.db past GitHub's 100 MB file limit."""
+    out = {k: p[k] for k in POST_KEYS if p.get(k)}
+    kids = [{"displayUrl": c["displayUrl"]} for c in p.get("childPosts") or []
+            if isinstance(c, dict) and c.get("displayUrl")]
+    if kids:
+        out["childPosts"] = kids
+    return out
+
+
+def prune_posts() -> None:
+    """Drop cached raw posts older than POST_KEEP_DAYS (only compare-models samples them)."""
+    cutoff = (datetime.now(TZ) - timedelta(days=POST_KEEP_DAYS)).isoformat(timespec="seconds")
+    db.conn().execute("DELETE FROM cache WHERE ns='instagram_post' AND created < ?", (cutoff,))
+    db.conn().commit()
 
 
 def _source_account(p: dict) -> str:
